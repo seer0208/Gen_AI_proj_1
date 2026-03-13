@@ -1,0 +1,8 @@
+# zip file
+*.zip
+
+# env folder
+vm1/**
+
+# weight folder
+weights/**
